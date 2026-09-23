@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c8b016bda8c11e68f5843b6b",
+  "owner": "jjjpkymfbak",
+  "repo": "page-ac5a7bf6593c4469306a2129",
+  "title": "慈善机场",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ac5a7bf6593c4469306a2129",
+      "a": "慈善机场",
+      "b": "2027官方最新地址导航",
+      "entity": "慈善机场",
+      "brand": "慈善机场",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "9287525e017191256790c5908e643d082aefc080b9de38676dd0ada872fa97ca",
+      "content": {
+        "primary_entity": "慈善机场",
+        "keyword1": "慈善机场",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_DESCRIPTION": "，慈善机场提供基础版、旗舰版与团队版三档订阅，月付与年付方式均可选，适合按设备数量、流量需求与订阅周期灵活挑选。",
+          "AI_HERO_SUBTITLE": "慈善机场多设备加速订阅",
+          "AI_HERO_INTRO": "慈善机场面向海外网络加速场景，提供多档订阅与客户端配置选择，可按设备数量、每月流量和预算挑选合适方案，适合个人与团队日常使用。",
+          "AI_VISUAL_TITLE": "慈善机场订阅选择",
+          "AI_HIGHLIGHT_1": "基础版 100GB 月流量",
+          "AI_HIGHLIGHT_2": "旗舰版 300GB 月流量",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 月流量",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURES_INTRO": "从流量、设备数到线路类型，按实际使用规模选择更合适。",
+          "AI_FEATURE_TITLE_1": "按流量选套餐",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按每月用量挑。",
+          "AI_FEATURE_TITLE_2": "按设备数选套餐",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台，旗舰版 5 台，团队版 20 台同时在线。",
+          "AI_FEATURE_TITLE_3": "按周期选付费",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版按年付仅需 ¥150/年。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备使用对应客户端，导入订阅后即可连接。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐覆盖个人到团队，可按流量、设备数与线路需求对比选择。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_GUIDE_INTRO": "选套餐、查看适配要求、按客户端文档导入订阅三步完成。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TEXT_1": "根据设备数量与每月流量，在基础版、旗舰版或团队版中选定套餐。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认系统与客户端要求，核对设备数量是否匹配所选套餐。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依客户端文档导入订阅信息，完成后测试连接与流媒体访问。",
+          "AI_CLOSING_TITLE": "选好套餐再上手",
+          "AI_CLOSING_TEXT": "按设备与流量选定套餐后，依客户端文档导入订阅即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版适合轻度上网与单人使用，旗舰版适合多设备与游戏加速，团队版适合高流量多设备场景。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，可根据同时在线设备数量选择。",
+          "AI_FAQ_ANSWER_3": "年付比月付更优惠，例如基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，长期使用推荐年付。",
+          "AI_FAQ_ANSWER_4": "订阅链接导入后，请在客户端内更新订阅，即可看到对应节点列表，按需选择线路连接。",
+          "AI_FAQ_ANSWER_5": "旗舰版提供 IPLC 专线游戏加速优化与 7x24 优先工单支持，适合对延迟和稳定性有要求的用户。",
+          "AI_FAQ_INTRO": "套餐选择、设备限制与订阅配置。",
+          "AI_FAQ_QUESTION_1": "基础版、旗舰版和团队版有什么区别？",
+          "AI_FAQ_QUESTION_2": "一个账号可以同时登录几台设备？",
+          "AI_FAQ_QUESTION_3": "年付和月付哪个更划算？",
+          "AI_FAQ_QUESTION_4": "订阅导入后如何更新节点？",
+          "AI_FAQ_QUESTION_5": "游戏加速推荐哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "afwck.cn",
+    "host": "afwck.cn"
+  },
+  "file_hashes": {
+    "index.html": "c3d012b127279a6b858bd41adcf2bc58e332897eff92d89143720e6b8abc94d7",
+    "sitemap.xml": "d72ec6e2192a6913682f2aed409d70b0cf8bcbc5e2bfe6d0a70f2cb1484bbaae",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f656fadc03ee76c256d79e73087bcd548116597909b07fb97767420699b22ac5",
+    "robots.txt": "de61ea4819b03494b99700efc796d58b539e74a0b0da10cac886d81f4ec84dd0",
+    "e684738e11c3a0d24a3ecac702268d0b.txt": "964c301b626965905ea24723ad5635f0b12297c9fc6c43551bfc043a360d880b"
+  },
+  "revision": "2448c69415e0ff6b7fd49019b633b4449357645a66c310269fa217a2a3b540c5"
+}

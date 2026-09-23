@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://afwck.cn/sitemap.xml
